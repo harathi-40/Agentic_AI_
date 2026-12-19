@@ -13,7 +13,6 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 from paper import is_research_paper, InvalidResearchPaperError
 
-
 @st.cache_resource
 def get_embedding_model():
     return HuggingFaceEmbeddings(
