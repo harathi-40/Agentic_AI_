@@ -1,4 +1,3 @@
-"""Semantic retrieval and generation for the optional AI mode."""
 import os
 import tempfile
 from uuid import uuid4
