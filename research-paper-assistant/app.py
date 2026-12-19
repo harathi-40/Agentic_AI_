@@ -1,4 +1,3 @@
-"""Streamlit interface for local search and optional Groq Q&A."""
 import hashlib
 import os
 from pathlib import Path
