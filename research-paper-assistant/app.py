@@ -1,3 +1,4 @@
+"""Streamlit interface for local search and optional Groq Q&A."""
 import hashlib
 import os
 from pathlib import Path
@@ -10,7 +11,7 @@ from paper import read_pages, search
 load_dotenv()
 st.set_page_config(page_title="Research Paper Assistant", layout="centered")
 st.title("Research Paper Assistant")
-mode = st.radio("Mode", ["Local search", "AI chat"], horizontal=True)
+mode = st.radio("Mode", ["Local search", "AI chat"], index=int(os.getenv("PAPER_START_AI") == "1"), horizontal=True)
 ai = mode == "AI chat"
 if ai:
     st.caption("Groq receives your question, retrieved passages and recent conversation. "

@@ -1,3 +1,4 @@
+"""Semantic retrieval and generation for the optional AI mode."""
 import os
 import tempfile
 from uuid import uuid4
@@ -12,6 +13,7 @@ from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 from paper import is_research_paper, InvalidResearchPaperError
+
 
 @st.cache_resource
 def get_embedding_model():

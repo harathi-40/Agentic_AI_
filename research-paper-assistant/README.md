@@ -1,3 +1,5 @@
+Windows: double-click Run_Groq.bat with Python 3.11 or 3.12 installed. A hidden prompt asks for your own Groq key unless already configured. The launcher makes one sample request with the included synthetic PDF before starting AI chat. Keep this folder unchanged for the smoke test. Use public papers only.
+
 # Research Paper Assistant
 
 [Pragada Harathi](https://www.linkedin.com/in/pragada-harathi) · Computer Science and Engineering · 2027
@@ -35,7 +37,7 @@ On macOS or Linux, create the environment with python3 and activate it with `sou
 
 ## How it works
 
-1. PyPDFLoader extracts text page by page. A simple filter checks for three research terms near the beginning of the document.
+1. PyPDFLoader extracts text page by page. A simple filter checks for three research terms across the document.
 2. LangChain splits pages into 1,000-character chunks with 200 characters of overlap. MiniLM encodes these chunks into a separate Chroma collection for each upload.
 3. The app combines the previous question with the current one to retrieve up to three passages. The prompt includes those passages, PDF page numbers and up to five previous turns.
 4. ChatGroq generates the response. The interface displays the actual retrieved passages separately so readers can check citations.

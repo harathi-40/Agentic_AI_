@@ -1,3 +1,4 @@
+"""Local text extraction and passage search. No external services required."""
 import re
 from io import BytesIO
 
@@ -5,9 +6,11 @@ from pypdf import PdfReader
 
 
 class InvalidResearchPaperError(ValueError):
-   
+    """Raised when an uploaded PDF does not appear to be a research paper."""
+
+
 def is_research_paper(pages):
-    combined_text = " ".join(page[:2000] for page in pages[:3]).lower()
+    combined_text = " ".join(page[:2000] for page in pages).lower()
     research_keywords = (
         "abstract",
         "keywords",

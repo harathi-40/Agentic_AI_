@@ -14,6 +14,15 @@ class PaperTests(unittest.TestCase):
         self.assertFalse(is_research_paper(["Shopping list and notes"]))
         self.assertTrue(is_research_paper(["Abstract Introduction Results"]))
 
+    def test_sections_across_document(self):
+        pages = [
+            "I. Introduction. The paper presents numerical results.",
+            "System model and analysis.",
+            "Coverage fraction discussion.",
+            "V. Conclusion. References.",
+        ]
+        self.assertTrue(is_research_paper(pages))
+
     def test_extraction_and_ranking(self):
         pages = read_pages((ROOT / "sample.pdf").read_bytes())
         self.assertEqual(len(pages), 2)
