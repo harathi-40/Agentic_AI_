@@ -13,7 +13,6 @@ Open the [five-page sample PDF](sample.pdf). It contains fictional data for test
 | Try this | What to check |
 | --- | --- |
 | How many labels did the team review? | Page 5 contains “The team reviewed the labels.” |
-| How many additional errors did assisted review find? | Page 5 reports three additional errors. |
 | How much time did they save? | The study did not measure time. An AI answer should avoid inventing a value. |
 
 ## Run locally
